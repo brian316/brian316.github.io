@@ -7,7 +7,7 @@ def test_hero(site):
     assert "I build the tools" in h1.get_text()
     assert h1.select_one("em").get_text(strip=True) == "teams actually use."
     body = s.select_one(".hero__body").get_text()
-    assert "7+ years" in body and "—" not in body
+    assert "8+ years" in body and "—" not in body
     assert s.select_one(".hero .eyebrow").get_text(" ", strip=True).upper().startswith("BRIAN DUENAS")
     cta = s.select_one(".hero a.btn")
     assert cta["href"].endswith("/resume/") and "Resume" in cta.get_text()
@@ -24,7 +24,7 @@ def test_rail_and_experience(site):
     assert len(s.select(".rail__cell")) == 3
     rows = s.select("[data-section=experience] article.row")
     exp = [r.select_one(".row__title").get_text(" ", strip=True) for r in rows]
-    assert exp[0] == "Founder · Gathrly" and exp[1].startswith("Quantum Applications Engineer") and len(exp) == 8
+    assert exp[0] == "Founder · Gathrly" and exp[1].startswith("Quantum Applications Engineer") and len(exp) == 7
     assert [r.select_one(".row__date").get_text(strip=True) for r in rows[:3]] == ["Now", "Now", "2024"]
 
 

@@ -8,7 +8,7 @@ def test_resume_page(site):
     for t in ["Quantum Applications Engineer", "Research Software Engineer", "Partner Technical Specialist",
               "Cloud Engineer", "Life Elixir", "Panasonic Avionics", "Computer Engineering", "Kubernetes, OpenShift"]:
         assert t in text, t
-    assert len(s.select(".skills__row")) == 5
+    assert len(s.select(".skills__row")) == 4
 
 
 def test_pdf_published(site):

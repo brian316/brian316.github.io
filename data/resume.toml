@@ -2,27 +2,23 @@
 # Source: "Brian Duenas – Resume 2026.pdf". Keep this and static/resume.pdf in sync.
 # Optional fields: jobs.location, jobs.url, roles.location, roles.end (omit = Present).
 
-summary = "Engineer with 7+ years of experience building cloud-native software, AI/ML infrastructure, and automation across hybrid cloud and large-scale device environments. At IBM, led client-facing initiatives for model training, inference, and fine-tuning on Kubernetes, and built LLM and MCP agent orchestration workflows. Strong in Python and TypeScript, infrastructure as code, and observability."
+summary = "Software Engineer with 8+ years of experience building cloud-native applications, AI/ML infrastructure, and distributed systems in Python and TypeScript. At IBM, led client-facing engineering initiatives, architecting Kubernetes-based LLM training, fine-tuning, and inference platforms, MCP agent orchestration workflows, REST APIs, and CI/CD automation across AWS and GCP. Open-source contributor (~90 PRs) and founder of Gathrly."
 
 [[skills]]
-label = "Languages"
-value = "Python, TypeScript, JavaScript; learning Go and Rust"
+label = "Languages & Backend"
+value = "Python, TypeScript, JavaScript, SQL, Bash; FastAPI, Flask, Node.js, REST APIs, WebSockets, PostgreSQL, Redis, OAuth, JWT, RBAC"
 
 [[skills]]
-label = "AI & Emerging Tech"
-value = "ML training, inference and fine-tuning pipelines; LLM and MCP agent orchestration; quantum computing"
+label = "AI & ML Systems"
+value = "LLMs, Agentic AI, Generative AI, MCP Agent Orchestration, RAG, PyTorch, Hugging Face, vLLM, Model Training, Fine-Tuning & Inference Pipelines, Quantum Applications"
 
 [[skills]]
-label = "Infrastructure"
-value = "Kubernetes, OpenShift, Docker, Helm, ArgoCD, Terraform, Ansible"
+label = "Cloud & Infrastructure"
+value = "Kubernetes, OpenShift, Docker, AWS (S3, EC2, ECS), GCP, Terraform, Helm, ArgoCD, CI/CD, GitHub Actions, DevOps, Infrastructure as Code, Linux, Distributed Systems"
 
 [[skills]]
-label = "Cloud & Development"
-value = "AWS (S3, EC2, ECS), GCP, Linux, Git, Flask, React, Next.js, REST"
-
-[[skills]]
-label = "Networking & Storage"
-value = "TCP/IP, HTTP, TLS, WebSockets; IBM Storage FlashSystem"
+label = "Frontend & Practices"
+value = "React, Next.js, Git, Agile, Scrum, Selenium, Gauge, TCP/IP, HTTP, TLS, Prometheus, Grafana, OpenTelemetry"
 
 # ---------------------------------------------------------------------------
 
@@ -32,7 +28,7 @@ url = "https://gathrlyapp.com/"
 
 [[jobs.roles]]
 title = "Founder"
-start = "2025"
+start = "January 2025"
 start_year = 2025
 highlight = "Founded and launched a group scheduling app that finds the time that works for everyone. On iOS, Android and the web."
 bullets = [
@@ -47,9 +43,12 @@ company = "IBM"
 title = "Quantum Applications Engineer"
 start = "July 2026"
 start_year = 2026
-highlight = "Building software and tooling that helps researchers turn complex ideas into practical quantum applications."
+location = "Remote"
+highlight = "Building scalable Python software, agent-driven developer tooling, and model evaluation pipelines for quantum and scientific AI applications."
 bullets = [
-  "Build scalable software and tooling that helps researchers turn complex ideas into practical quantum applications.",
+  "Develop scalable Python software and developer tooling translating research concepts into practical quantum and scientific AI applications.",
+  "Engineered an automated, agent-driven PR review CLI pairing deterministic CI checks (lint, types, affected tests, breaking-change detection) with read-only LLM agent evaluation, regression evals, and credential isolation.",
+  "Built and deployed an end-to-end model evaluation pipeline and full-stack leaderboard dashboard (Python API, Redis, S3 object storage, web UI) tracking fine-tuning jobs, logs, checkpoints, and benchmark metrics.",
 ]
 
 [[jobs.roles]]
@@ -57,34 +56,26 @@ title = "Research Software Engineer"
 start = "February 2024"
 end = "July 2026"
 start_year = 2024
-highlight = "Led cloud initiatives building AI infrastructure for model training, inference, and fine-tuning on Kubernetes."
+location = "Remote"
+highlight = "Architected Kubernetes AI/ML infrastructure, model-serving SDKs, and LLM/MCP agent workflows; cut model onboarding time 4x."
 bullets = [
-  "Led cloud initiatives building AI infrastructure for model training, inference, and fine-tuning on Kubernetes.",
-  "Architected end-to-end ML pipelines with Terraform, Helm, and ArgoCD, emphasizing auto-remediation and reproducibility.",
-  "Developed LLM and MCP agent orchestration workflows.",
+  "Architected Kubernetes-based AI/ML infrastructure for model training, fine-tuning, and inference with Terraform, Helm, and ArgoCD, cutting model deployment and onboarding time 4x (from 4 days to 1 day).",
+  "Engineered a Kubernetes job-scheduling REST API in Python for distributed model fine-tuning (cookie/JWT/model auth, live log streaming, dataset handling, uv CI/CD), supporting client work that closed a multi-million-dollar enterprise deal.",
+  "Built a Python model-serving SDK and reusable OpenShift/Helm deployment templates to expose ML models as scalable API services with multiprocessing, async queues, caching, and AWS S3 sync.",
+  "Developed production LLM and MCP agent orchestration workflows and integrated model-serving APIs into IBM's open-source scientific AI toolkit for client-facing research engagements.",
 ]
 
 [[jobs.roles]]
-title = "Partner Technical Specialist"
-start = "August 2023"
-end = "February 2024"
-start_year = 2023
-highlight = "Technical expertise for partners and clients on Cyber Resilience and IBM Storage FlashSystem."
-bullets = [
-  "Provided technical expertise to partners and clients on Cyber Resilience solutions and IBM Storage FlashSystem (NVMe flash systems).",
-]
-
-[[jobs.roles]]
-title = "Cloud Engineer"
+title = "Cloud Engineer & Partner Technical Specialist"
 start = "May 2021"
 end = "February 2024"
 start_year = 2021
 location = "Costa Mesa, CA"
-highlight = "Shipped MVPs at enterprise scale: Kubernetes backends, Flask APIs, Next.js frontends, Terraform/Ansible/ArgoCD pipelines."
+highlight = "Delivered enterprise MVPs (~$500K–$2M engagements) with Flask APIs, Next.js apps, Kubernetes/ArgoCD pipelines, and Cyber Resilience consulting."
 bullets = [
-  "Delivered MVPs with startup agility at enterprise scale; maintained backend Kubernetes infrastructure and automated deployment pipelines with Terraform, Ansible, Helm, and ArgoCD.",
-  "Built backend APIs (Python/Flask) and TypeScript/Next.js frontends to orchestrate hybrid workloads and manage configuration.",
-  "Integrated Prometheus telemetry into orchestration systems for fine-grained observability.",
+  "Partnered directly with enterprise clients in agile teams to deliver production MVPs across ~$500K–$2M engagements, building Python/Flask REST APIs and TypeScript/Next.js apps for hybrid cloud workload orchestration.",
+  "Automated client-facing Kubernetes environments and multi-stage CI/CD deployment pipelines using Terraform, Ansible, Helm, and ArgoCD, integrating Prometheus telemetry for workload visibility.",
+  "Led client-facing technical engagements with enterprise customers and partners on Cyber Resilience architectures and enterprise NVMe flash storage deployments (Partner Technical Specialist rotation).",
 ]
 
 [[jobs]]
@@ -92,13 +83,15 @@ company = "Life Elixir LLC"
 location = "Irvine, CA"
 
 [[jobs.roles]]
-title = "Python Developer"
+title = "Python Developer (Part-time)"
 start = "October 2020"
 end = "May 2021"
 start_year = 2020
-highlight = "Resilient ML services on Docker, Flask and AWS for real-time predictive modeling."
+highlight = "Resilient Python/Flask and Docker ML microservices on AWS, improving model training and inference performance by 25%."
 bullets = [
-  "Designed resilient ML services with Docker, Flask, and AWS (S3, EC2, ECS) for real-time predictive modeling, with health checks, monitoring, and failover logic.",
+  "Designed resilient Python/Flask and Docker ML microservices on AWS (S3, EC2, ECS) powering real-time predictive modeling.",
+  "Optimized ML model training and inference codepaths, achieving a 25% performance improvement across production workloads.",
+  "Implemented automated health checks, monitoring, and failover logic to ensure reliable production service availability.",
 ]
 
 [[jobs]]
@@ -106,28 +99,31 @@ company = "Panasonic Avionics Corporation"
 location = "Lake Forest, CA"
 
 [[jobs.roles]]
-title = "Software Engineer & Systems Engineer"
+title = "Software & Systems Engineer"
 start = "January 2020"
 end = "May 2021"
 start_year = 2020
-highlight = "Remote device-testing UI for network engineers during COVID-19; automated avionics software testing."
+highlight = "Remote device-orchestration platform during COVID-19 and automated avionics validation suites (3x faster turnaround)."
 bullets = [
-  "Built a remote orchestration UI (Python asyncio, Flask, Docker, React) so network engineers could test devices from anywhere during COVID-19.",
-  "Automated avionics software testing with Selenium, Gauge, and Python, reducing time-to-validation.",
-  "Managed a Linux test lab of hundreds to thousands of devices and debugged TCP/IP and high-availability network systems.",
+  "Built a remote device-orchestration platform (Python asyncio, Flask, Docker, React) that kept in-person avionics labs operational during COVID-19, enabling software and network teams to run tests rapidly and track live lab device state remotely.",
+  "Automated avionics software validation suites using Python, Selenium, and Gauge, delivering 3x faster validation turnaround.",
+  "Administered a Linux test lab spanning 100s–1,000+ devices, debugging TCP/IP protocols and high-availability network systems.",
 ]
 
 [[jobs]]
 company = "California State University, San Bernardino"
+location = "San Bernardino, CA"
 
 [[jobs.roles]]
 title = "Software Engineer, Research Assistant"
 start = "January 2019"
 end = "September 2019"
 start_year = 2019
-highlight = "IoT parking monitor with real-time dashboards for campus traffic flow."
+highlight = "IoT parking sensors, custom TCP/IP ingestion client, and real-time GCP traffic dashboards for campus parking visibility."
 bullets = [
-  "Built and deployed an IoT parking monitor (Python, Flask, TCP/IP sensors, BigQuery, App Engine) with real-time dashboards for campus traffic flow.",
+  "Sourced and installed IoT sensors across campus parking structure entrances to capture real-time vehicle traffic flow.",
+  "Reverse-engineered TCP/IP sensor packets from hardware datasheets and packet captures to build a custom Python ingestion client.",
+  "Built and deployed a Flask backend and real-time traffic dashboards on GCP (BigQuery, App Engine) for campus parking visibility.",
 ]
 
 # ---------------------------------------------------------------------------
