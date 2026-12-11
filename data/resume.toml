@@ -1,5 +1,5 @@
 # Resume content — rendered on /resume/ and the homepage Experience timeline.
-# Source: "Brian Duenas – Resume 2026.pdf". Keep this and static/resume.pdf in sync.
+# Source: "Brian Duenas – Resume 2026.pdf". Keep this and static/Brian-Duenas-Resume.pdf in sync.
 # Optional fields: jobs.location, jobs.url, roles.location, roles.end (omit = Present).
 
 summary = "Software Engineer with 8+ years of experience building cloud-native applications, AI/ML infrastructure, and distributed systems in Python and TypeScript. At IBM, led client-facing engineering initiatives, architecting Kubernetes-based LLM training, fine-tuning, and inference platforms, MCP agent orchestration workflows, REST APIs, and CI/CD automation across AWS and GCP. Open-source contributor (~90 PRs) and founder of Gathrly."
@@ -40,7 +40,7 @@ bullets = [
 company = "IBM"
 
 [[jobs.roles]]
-title = "Quantum Applications Engineer"
+title = "Member of Technical Staff"
 start = "July 2026"
 start_year = 2026
 location = "Remote"

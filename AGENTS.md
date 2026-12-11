@@ -24,7 +24,7 @@ Personal portfolio and blog for bduenas.com. It's a Zola static site with its ow
 
 ## Where content lives
 - Homepage and `/resume/` are rendered from `data/resume.toml` and `data/work.toml`, loaded with `load_data`. Hero copy and contact details are `[extra]` in `config.toml`. Edit the data, not the templates.
-- `data/resume.toml` mirrors `static/resume.pdf`, so keep them in sync. The PDF may contain Brian's phone number and Yahoo email; rendered HTML must not (`test_no_private_contact_in_html`).
+- `data/resume.toml` mirrors `static/Brian-Duenas-Resume.pdf`, so keep them in sync. The PDF may contain Brian's phone number and Yahoo email; rendered HTML must not (`test_no_private_contact_in_html`).
 - `/blog/` is a merged Writing index of blog and notes (`templates/writing.html`). Nav links are hard-coded in `templates/base.html`; they don't loop over sections.
 - Posts get their date from the `YYYY-MM-DD-` filename prefix. A page without a date is silently dropped from the lists.
 

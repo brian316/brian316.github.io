@@ -91,7 +91,7 @@ def test_person_structured_data_on_home(site):
     blocks = [json.loads(t.string) for t in html(site, "/").select('script[type="application/ld+json"]')]
     person = next(b for b in blocks if b.get("@type") == "Person")
     assert person["name"] == "Brian Duenas" and person["url"] == "https://bduenas.com/"
-    assert person["jobTitle"] == "Quantum Applications Engineer"
+    assert person["jobTitle"] == "Member of Technical Staff"
     assert person["worksFor"] == {"@type": "Organization", "name": "IBM"}
     assert person["image"] == "https://bduenas.com/images/profile.jpg"
     assert set(person["sameAs"]) == {"https://github.com/brian316", "https://www.linkedin.com/in/duenas-brian", "https://gathrlyapp.com/"}

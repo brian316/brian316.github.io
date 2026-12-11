@@ -24,7 +24,7 @@ def test_rail_and_experience(site):
     assert len(s.select(".rail__cell")) == 3
     rows = s.select("[data-section=experience] article.row")
     exp = [r.select_one(".row__title").get_text(" ", strip=True) for r in rows]
-    assert exp[0] == "Founder · Gathrly" and exp[1].startswith("Quantum Applications Engineer") and len(exp) == 7
+    assert exp[0] == "Founder · Gathrly" and exp[1].startswith("Member of Technical Staff") and len(exp) == 7
     assert [r.select_one(".row__date").get_text(strip=True) for r in rows[:3]] == ["Now", "Now", "2024"]
 
 

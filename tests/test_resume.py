@@ -3,16 +3,18 @@ from conftest import html
 
 def test_resume_page(site):
     s = html(site, "/resume/")
-    assert s.select_one('a.btn[href$="/resume.pdf"]').get_text(strip=True) == "Download PDF"
+    btn = s.select_one('a.btn[href$="/Brian-Duenas-Resume.pdf"]')
+    assert btn and btn.get_text(strip=True) == "Download PDF"
+    assert btn.get("download") == "Brian-Duenas-Resume.pdf"
     text = s.get_text(" ")
-    for t in ["Quantum Applications Engineer", "Research Software Engineer", "Partner Technical Specialist",
+    for t in ["Member of Technical Staff", "Research Software Engineer", "Partner Technical Specialist",
               "Cloud Engineer", "Life Elixir", "Panasonic Avionics", "Computer Engineering", "Kubernetes, OpenShift"]:
         assert t in text, t
     assert len(s.select(".skills__row")) == 4
 
 
 def test_pdf_published(site):
-    assert (site / "resume.pdf").stat().st_size > 50_000
+    assert (site / "Brian-Duenas-Resume.pdf").stat().st_size > 50_000
 
 
 def test_optional_fields_omitted(site):
