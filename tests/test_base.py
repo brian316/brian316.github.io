@@ -111,3 +111,31 @@ def test_404_not_indexed_and_no_canonical(site):
     s = BeautifulSoup((site / "404.html").read_text(), "html.parser")
     assert not s.select_one('link[rel="canonical"]')
     assert s.select_one('meta[name="robots"]')["content"] == "noindex"
+
+
+def test_unique_descriptions_and_matching_og_description(site):
+    seen = set()
+    for u in SEO_PAGES:
+        s = html(site, u)
+        desc = s.select_one('meta[name="description"]')["content"]
+        og_desc = s.select_one('meta[property="og:description"]')["content"]
+        assert desc and desc == og_desc, u
+        assert desc not in seen, (u, desc)
+        seen.add(desc)
+        assert not s.select_one('meta[name="robots"]'), u
+
+
+def test_post_og_type_is_article(site):
+    assert html(site, "/notes/macos-sd-card-read-only/").select_one('meta[property="og:type"]')["content"] == "article"
+    assert html(site, "/").select_one('meta[property="og:type"]')["content"] == "website"
+
+
+def test_noindex_pages_marked_and_excluded_from_sitemap(site):
+    import xml.etree.ElementTree as ET
+    for u in ["/notes/", "/blog/init-blog/"]:
+        robots = html(site, u).select_one('meta[name="robots"]')
+        assert robots and robots["content"] == "noindex, follow", u
+    root = ET.fromstring((site / "sitemap.xml").read_text())
+    ns = {"s": "http://www.sitemaps.org/schemas/sitemap/0.9"}
+    locs = {el.text for el in root.findall("s:url/s:loc", ns)}
+    assert locs == {"https://bduenas.com" + u for u in SEO_PAGES}

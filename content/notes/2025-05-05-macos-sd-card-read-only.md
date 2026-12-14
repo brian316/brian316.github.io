@@ -1,5 +1,6 @@
 +++
 title = "macOS SD Card Read Only Issues"
+description = "How to fix an SD card stuck in read-only mode on macOS by remounting the volume as read/write with diskutil and mount."
 +++
 
 [tl;dr](#solution)

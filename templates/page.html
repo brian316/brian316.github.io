@@ -3,6 +3,9 @@
 {% block title %}{{ page.title }} · {{ config.extra.author }}{% endblock title %}
 {% block og_title %}{{ page.title }}{% endblock og_title %}
 {% block description %}{{ page.description or config.description }}{% endblock description %}
+{% block og_description %}{{ page.description or config.description }}{% endblock og_description %}
+{% block og_type %}article{% endblock og_type %}
+{% block head_extra %}{% if page.extra?.noindex %}<meta name="robots" content="noindex, follow">{% endif %}{% endblock head_extra %}
 
 {% block main %}
 <article class="container post">

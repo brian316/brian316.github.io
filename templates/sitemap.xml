@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+{%- set root = get_section(path="_index.md") -%}
+{%- set_global excluded = [] -%}
+{%- for sp in root.subsections -%}
+{%- set sec = get_section(path=sp) -%}
+{%- if sec.extra?.noindex %}{% set_global excluded = [...excluded, sec.permalink] %}{% endif -%}
+{%- for p in sec.pages -%}
+{%- if p.extra?.noindex %}{% set_global excluded = [...excluded, p.permalink] %}{% endif -%}
+{%- endfor -%}
+{%- endfor %}
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+{%- for entry in entries %}{% if entry.permalink not in excluded %}
+    <url>
+        <loc>{{ entry.permalink | escape_xml | safe }}</loc>{% if entry.updated %}
+        <lastmod>{{ entry.updated }}</lastmod>{% endif %}
+    </url>
+{%- endif %}{% endfor %}
+</urlset>

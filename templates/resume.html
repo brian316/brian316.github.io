@@ -2,6 +2,8 @@
 
 {% block title %}Resume · {{ config.extra.author }}{% endblock title %}
 {% block og_title %}Resume · {{ config.extra.author }}{% endblock og_title %}
+{% block description %}{{ section.description or config.description }}{% endblock description %}
+{% block og_description %}{{ section.description or config.description }}{% endblock og_description %}
 
 {% block main %}
 {% set r = load_data(path="data/resume.toml") %}

@@ -1,5 +1,6 @@
 +++
 title = "About"
+description = "About Brian Duenas, a software engineer at IBM focused on cloud-native platforms, open source, and internal developer tools."
 weight = 3
 +++
 
