@@ -11,7 +11,7 @@ def test_hero(site):
     assert s.select_one(".hero .eyebrow").get_text(" ", strip=True).upper().startswith("BRIAN DUENAS")
     cta = s.select_one(".hero a.btn")
     assert cta["href"].endswith("/resume/") and "Resume" in cta.get_text()
-    assert s.select_one('.hero a[href="mailto:hello@bduenas.com"]')
+    assert s.select_one('.hero a[href="mailto:brian@bduenas.com"]')
 
 
 def test_section_order(site):
