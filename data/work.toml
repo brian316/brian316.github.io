@@ -24,8 +24,8 @@ note = "Cloud → Research → Quantum."
 
 [[stats]]
 label = "Open source"
-value = "~90 PRs"
-note = "Across 15+ repositories."
+value = "68 PRs"
+note = "Merged across 15 public repos."
 
 # ---------------------------------------------------------------------------
 

@@ -1,24 +1,24 @@
 # Resume content — rendered on /resume/ and the homepage Experience timeline.
-# Source: "Brian Duenas – Resume 2026.pdf". Keep this and static/Brian-Duenas-Resume.pdf in sync.
+# Source: "Brian Duenas – Resume 2026 (AI Infrastructure).pdf". Keep this and static/Brian-Duenas-Resume.pdf in sync.
 # Optional fields: jobs.location, jobs.url, roles.location, roles.end (omit = Present).
 
-summary = "Software Engineer with 8+ years of experience building cloud-native applications, AI/ML infrastructure, and distributed systems in Python and TypeScript. At IBM, led client-facing engineering initiatives, architecting Kubernetes-based LLM training, fine-tuning, and inference platforms, MCP agent orchestration workflows, REST APIs, and CI/CD automation across AWS and GCP. Open-source contributor (~90 PRs) and founder of Gathrly."
+summary = "Software Engineer with 8+ years of experience developing Python applications, Linux-based systems, distributed platforms, and cloud infrastructure, with recent specialization in AI infrastructure, Kubernetes orchestration, automated deployment, and platform integration. At IBM, led production delivery of GPU-backed scientific services on Kubernetes, built a Python model-serving SDK, and engineered AI-assisted code review tooling for 40+ engineers."
 
 [[skills]]
 label = "Languages & Backend"
-value = "Python, TypeScript, JavaScript, SQL, Bash; FastAPI, Flask, Node.js, REST APIs, WebSockets, PostgreSQL, Redis, OAuth, JWT, RBAC"
+value = "Python, TypeScript, JavaScript, SQL, Bash, FastAPI, Flask, asyncio, multiprocessing, REST APIs, WebSockets"
 
 [[skills]]
-label = "AI & ML Systems"
-value = "LLMs, Agentic AI, Generative AI, MCP Agent Orchestration, RAG, PyTorch, Hugging Face, vLLM, Model Training, Fine-Tuning & Inference Pipelines, Quantum Applications"
+label = "AI & Compute"
+value = "Kubernetes, OpenShift, Slurm, Kubeflow, Kueue, PyTorch, LLMs, MCP, GPU scheduling, model serving"
 
 [[skills]]
-label = "Cloud & Infrastructure"
-value = "Kubernetes, OpenShift, Docker, AWS (S3, EC2, ECS), GCP, Terraform, Helm, ArgoCD, CI/CD, GitHub Actions, DevOps, Infrastructure as Code, Linux, Distributed Systems"
+label = "Cloud & Systems"
+value = "AWS, GCP, Linux, Docker, Terraform, Helm, Argo CD, GitOps, Kustomize, Ansible, Git, GitHub Actions, CI/CD, TCP/IP"
 
 [[skills]]
-label = "Frontend & Practices"
-value = "React, Next.js, Git, Agile, Scrum, Selenium, Gauge, TCP/IP, HTTP, TLS, Prometheus, Grafana, OpenTelemetry"
+label = "Data, Security & Monitoring"
+value = "Redis, PostgreSQL, MongoDB, Amazon S3, TLS, RBAC, JWT, Prometheus, Grafana, OpenTelemetry"
 
 # ---------------------------------------------------------------------------
 
@@ -30,10 +30,9 @@ url = "https://gathrlyapp.com/"
 title = "Founder"
 start = "January 2025"
 start_year = 2025
-highlight = "Founded and launched a group scheduling app that finds the time that works for everyone. On iOS, Android and the web."
+highlight = "Launched a group scheduling app for iOS, Android, and web with calendar sync, real-time voting, and shared invitations."
 bullets = [
-  "Founded Gathrly, an app that checks everyone's calendars and finds the time that actually works, so groups stop negotiating in the chat.",
-  "Took it from an idea I'd carried since 2018 to a public launch on iOS, Android and the web in 2025.",
+  "Launched Gathrly, a group scheduling app for iOS, Android, and web with calendar sync, real-time voting, and shared invitations.",
 ]
 
 [[jobs]]
@@ -44,11 +43,13 @@ title = "Member of Technical Staff"
 start = "July 2026"
 start_year = 2026
 location = "Remote"
-highlight = "Building scalable Python software, agent-driven developer tooling, and model evaluation pipelines for quantum and scientific AI applications."
+highlight = "GPU workload orchestration on AWS, OpenShift, and Slurm, deterministic training regression suites, and an AI-assisted code review CLI for 40+ engineers."
 bullets = [
-  "Develop scalable Python software and developer tooling translating research concepts into practical quantum and scientific AI applications.",
-  "Engineered an automated, agent-driven PR review CLI pairing deterministic CI checks (lint, types, affected tests, breaking-change detection) with read-only LLM agent evaluation, regression evals, and credential isolation.",
-  "Built and deployed an end-to-end model evaluation pipeline and full-stack leaderboard dashboard (Python API, Redis, S3 object storage, web UI) tracking fine-tuning jobs, logs, checkpoints, and benchmark metrics.",
+  "Separated a FastAPI service from its GPU worker so health checks stayed responsive during long jobs, persisting pending requests in Redis across API rollouts.",
+  "Engineered GPU workload orchestration on AWS and OpenShift, enforcing resource isolation, preventing oversubscription, and scheduling batch workloads on idle NVIDIA A100 GPUs between production rollouts.",
+  "Implemented Slurm recovery checks to detect truncated outputs and rerun only incomplete samples after timeouts or full disks. Verified that all 1,795 completed samples were skipped.",
+  "Eliminated CUDA/CPU nondeterminism across 16 training tests (tightening tolerances from 20–90% to 1%) and automated weekly NVIDIA H200 Slurm regression runs (~30 min/pass).",
+  "Engineered an AI-assisted code review CLI for 40+ engineers with API compatibility checks, base-revision diffs, and flaky-test reruns.",
 ]
 
 [[jobs.roles]]
@@ -57,12 +58,12 @@ start = "February 2024"
 end = "July 2026"
 start_year = 2024
 location = "Remote"
-highlight = "Architected Kubernetes AI/ML infrastructure, model-serving SDKs, and LLM/MCP agent workflows; cut model onboarding time 4x."
+highlight = "Distributed fine-tuning controller with Kubeflow and Kueue, a Python model-serving SDK, and Helm/Argo CD deployment automation from days to hours."
 bullets = [
-  "Architected Kubernetes-based AI/ML infrastructure for model training, fine-tuning, and inference with Terraform, Helm, and ArgoCD, cutting model deployment and onboarding time 4x (from 4 days to 1 day).",
-  "Engineered a Kubernetes job-scheduling REST API in Python for distributed model fine-tuning (cookie/JWT/model auth, live log streaming, dataset handling, uv CI/CD), supporting client work that closed a multi-million-dollar enterprise deal.",
-  "Built a Python model-serving SDK and reusable OpenShift/Helm deployment templates to expose ML models as scalable API services with multiprocessing, async queues, caching, and AWS S3 sync.",
-  "Developed production LLM and MCP agent orchestration workflows and integrated model-serving APIs into IBM's open-source scientific AI toolkit for client-facing research engagements.",
+  "Built a Python/FastAPI controller for an enterprise customer to launch and track distributed fine-tuning jobs on IBM SaaS.",
+  "Integrated Kubeflow for multi-node jobs and Kueue for workload admission, streaming live logs over WebSockets and syncing checkpoints to Amazon S3 via sidecar.",
+  "Developed a Python model-serving SDK with Redis priority queues for interactive requests and background jobs.",
+  "Automated initial model deployment from days to hours across 8+ service codebases with reusable Helm and Argo CD integration templates.",
 ]
 
 [[jobs.roles]]
@@ -71,11 +72,11 @@ start = "May 2021"
 end = "February 2024"
 start_year = 2021
 location = "Costa Mesa, CA"
-highlight = "Delivered enterprise MVPs (~$500K–$2M engagements) with Flask APIs, Next.js apps, Kubernetes/ArgoCD pipelines, and Cyber Resilience consulting."
+highlight = "Delivered Flask APIs and Next.js apps for $1M–$2M hybrid cloud projects, Kubernetes/CI/CD automation, and cyber resilience consulting."
 bullets = [
-  "Partnered directly with enterprise clients in agile teams to deliver production MVPs across ~$500K–$2M engagements, building Python/Flask REST APIs and TypeScript/Next.js apps for hybrid cloud workload orchestration.",
-  "Automated client-facing Kubernetes environments and multi-stage CI/CD deployment pipelines using Terraform, Ansible, Helm, and ArgoCD, integrating Prometheus telemetry for workload visibility.",
-  "Led client-facing technical engagements with enterprise customers and partners on Cyber Resilience architectures and enterprise NVMe flash storage deployments (Partner Technical Specialist rotation).",
+  "Delivered Flask APIs and TypeScript/Next.js applications for hybrid cloud projects valued at $1M–$2M.",
+  "Standardized configuration management and deployment automation for Kubernetes and CI/CD with Terraform, Ansible, Helm, and Argo CD.",
+  "Led customer and partner engagements on cyber resilience architecture and NVMe storage deployments.",
 ]
 
 [[jobs]]
@@ -87,11 +88,11 @@ title = "Python Developer (Part-time)"
 start = "October 2020"
 end = "May 2021"
 start_year = 2020
-highlight = "Resilient Python/Flask and Docker ML microservices on AWS, improving model training and inference performance by 25%."
+highlight = "Containerized Python/Flask microservices on AWS serving real-time predictive models with automated health checks and failover recovery."
 bullets = [
-  "Designed resilient Python/Flask and Docker ML microservices on AWS (S3, EC2, ECS) powering real-time predictive modeling.",
-  "Optimized ML model training and inference codepaths, achieving a 25% performance improvement across production workloads.",
-  "Implemented automated health checks, monitoring, and failover logic to ensure reliable production service availability.",
+  "Engineered containerized Python/Flask microservices on AWS (EC2, ECS, S3) serving real-time predictive models.",
+  "Implemented automated health checks, service monitoring, and failover recovery for production availability.",
+  "Optimized Python model training and inference execution paths powering live prediction workloads.",
 ]
 
 [[jobs]]
@@ -103,11 +104,11 @@ title = "Software & Systems Engineer"
 start = "January 2020"
 end = "May 2021"
 start_year = 2020
-highlight = "Remote device-orchestration platform during COVID-19 and automated avionics validation suites (3x faster turnaround)."
+highlight = "Debugged TCP/IP across 1,000+ lab devices, built a remote Python asyncio and React test platform, and accelerated avionics validation 3x."
 bullets = [
-  "Built a remote device-orchestration platform (Python asyncio, Flask, Docker, React) that kept in-person avionics labs operational during COVID-19, enabling software and network teams to run tests rapidly and track live lab device state remotely.",
-  "Automated avionics software validation suites using Python, Selenium, and Gauge, delivering 3x faster validation turnaround.",
-  "Administered a Linux test lab spanning 100s–1,000+ devices, debugging TCP/IP protocols and high-availability network systems.",
+  "Traced TCP/IP failures to individual devices using SSH and Linux logs in avionics labs with over 1,000 devices; submitted upstream display fixes and regression tests.",
+  "Developed a Python asyncio and React platform so engineers could test hardware remotely and track devices live.",
+  "Accelerated avionics validation 3x by automating tests with Python, Selenium, and Gauge.",
 ]
 
 [[jobs]]
@@ -119,11 +120,11 @@ title = "Software Engineer, Research Assistant"
 start = "January 2019"
 end = "September 2019"
 start_year = 2019
-highlight = "IoT parking sensors, custom TCP/IP ingestion client, and real-time GCP traffic dashboards for campus parking visibility."
+highlight = "IoT parking sensors, custom TCP/IP ingestion client, and live Flask/BigQuery parking dashboard on Google App Engine."
 bullets = [
-  "Sourced and installed IoT sensors across campus parking structure entrances to capture real-time vehicle traffic flow.",
-  "Reverse-engineered TCP/IP sensor packets from hardware datasheets and packet captures to build a custom Python ingestion client.",
-  "Built and deployed a Flask backend and real-time traffic dashboards on GCP (BigQuery, App Engine) for campus parking visibility.",
+  "Decoded TCP/IP sensor protocols from packet captures and data sheets to build a Python ingestion client.",
+  "Built a live parking dashboard with Flask, BigQuery, and Google App Engine.",
+  "Installed IoT sensors at campus parking entrances to measure vehicle traffic.",
 ]
 
 # ---------------------------------------------------------------------------
